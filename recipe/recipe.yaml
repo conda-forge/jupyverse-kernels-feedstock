@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: jupyverse-kernels
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-kernels/jupyverse_kernels-${{ version }}.tar.gz
-    sha256: 174a0a0995f8d55e17c1712c41dcbdd93ee38078d9385e6939d24666d60fb4a1
+    sha256: 772c3ce502571f77468c5ebc897dc959696ac0aebd7574622f0ab790f2546eab
 
 build:
   noarch: python
@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastapi-core
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-kernel >=0.1.0,<0.2.0
     - pydantic
